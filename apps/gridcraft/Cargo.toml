@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 publish = false
-default-run = "gridcraft"
+default-run = "lyfe-sheets"
 description = "Lyfe Sheets desktop app"
 
 [lints]
