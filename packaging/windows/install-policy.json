@@ -1,0 +1,150 @@
+{
+  "id": "gridcraft",
+  "name": "Lyfe Sheets",
+  "upgradeCode": "5511327B-F305-41BE-92D0-EB84944E7C4D",
+  "sources": [
+    "gridcraft.wxs"
+  ],
+  "icon": "assets/app-icon/gridcraft.ico",
+  "localization": [],
+  "extensions": [],
+  "payloads": [
+    "gridcraft-cli.exe",
+    "gridcraft.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\gridcraft.exe",
+      "",
+      "[#GridcraftExe]"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Lyfe Sheets.Workbook",
+      "",
+      "Lyfe Sheets Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Lyfe Sheets.Workbook\\DefaultIcon",
+      "",
+      "\"[#GridcraftExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Lyfe Sheets.Workbook\\shell\\open\\command",
+      "",
+      "\"[#GridcraftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Lyfe Sheets.TextData",
+      "",
+      "Lyfe Sheets Text Data"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Lyfe Sheets.TextData\\DefaultIcon",
+      "",
+      "\"[#GridcraftExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Lyfe Sheets.TextData\\shell\\open\\command",
+      "",
+      "\"[#GridcraftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsx\\OpenWithProgids",
+      "Lyfe Sheets.Workbook",
+      "Lyfe Sheets.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsm\\OpenWithProgids",
+      "Lyfe Sheets.Workbook",
+      "Lyfe Sheets.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsb\\OpenWithProgids",
+      "Lyfe Sheets.Workbook",
+      "Lyfe Sheets.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.ods\\OpenWithProgids",
+      "Lyfe Sheets.Workbook",
+      "Lyfe Sheets.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.csv\\OpenWithProgids",
+      "Lyfe Sheets.TextData",
+      "Lyfe Sheets.TextData"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.tsv\\OpenWithProgids",
+      "Lyfe Sheets.TextData",
+      "Lyfe Sheets.TextData"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Capabilities",
+      "ApplicationName",
+      "Lyfe Sheets"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Capabilities",
+      "ApplicationDescription",
+      "Open-source spreadsheet for .xlsx, CSV and TSV files"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Capabilities\\FileAssociations",
+      ".xlsx",
+      "Lyfe Sheets.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Capabilities\\FileAssociations",
+      ".xlsm",
+      "Lyfe Sheets.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Capabilities\\FileAssociations",
+      ".csv",
+      "Lyfe Sheets.TextData"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Capabilities\\FileAssociations",
+      ".tsv",
+      "Lyfe Sheets.TextData"
+    ],
+    [
+      "-1",
+      "Software\\RegisteredApplications",
+      "Lyfe Sheets",
+      "Software\\Lyfe Sheets\\Capabilities"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Installer",
+      "DesktopShortcut",
+      "[DESKTOPSHORTCUT]"
+    ],
+    [
+      "-1",
+      "Software\\Lyfe Sheets\\Installer",
+      "DesktopShortcutComponent",
+      "#1"
+    ]
+  ],
+  "mode": "dualScope"
+}
