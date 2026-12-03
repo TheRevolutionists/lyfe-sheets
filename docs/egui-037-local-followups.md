@@ -166,7 +166,7 @@ has.
   bytes, raw wasm and compressed wasm are **not measured yet**: the size gate is a parent
   acceptance item, not a claim made here.
 - Native builds opt into the OFL `LXGW WenKai Lite` face from craft-fonts'
-  `fonts/simplified-chinese-manifest.txt` (the same face DeckCraft uses). The barred `Noto Sans CJK`
+  `fonts/simplified-chinese-manifest.txt` (the same face Lyfe Slides uses). The barred `Noto Sans CJK`
   collection still never enters; system Han faces still lead when installed. `CRAFT_FONTS_REQUIRED=1`
   native builds require the Chinese manifest, ordinary builds tolerate an older checkout without
   it, and `WEB_ALLOWED` excludes it. The Chinese samples join the strict script test only when the
