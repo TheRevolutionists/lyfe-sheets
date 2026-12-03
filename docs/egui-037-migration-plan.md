@@ -723,7 +723,7 @@ Anchors: `crates/engine/src/cmd/*` (unchanged), `crates/ui-egui/src/lib.rs::run_
   them. All are OFL/non-barred, so the asset policy holds; the policy and size gate must describe
   the actual set, not claim five faces.
 - Simplified Chinese is a native-only opt-in: the OFL `LXGW WenKai Lite` row from craft-fonts'
-  `fonts/simplified-chinese-manifest.txt` (the face DeckCraft uses). It is outside `WEB_ALLOWED`
+  `fonts/simplified-chinese-manifest.txt` (the face Lyfe Slides uses). It is outside `WEB_ALLOWED`
   and never enters the wasm bundle; `CRAFT_FONTS_REQUIRED=1` native builds require the manifest,
   while ordinary builds tolerate an older checkout without it. System Han faces still lead the
   chain when present. The native font set (including this face) needs its own raw/compressed size
